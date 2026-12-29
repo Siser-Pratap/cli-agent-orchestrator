@@ -2666,7 +2666,7 @@ async def health_check():
         # wait for a synchronous create from their own settings, so an operator
         # can compare the two here when the client runs with a different
         # environment or on another host.
-        "provider_init_timeout": int(server_settings["provider_init_timeout"]),
+        "provider_init_timeout": int(get_server_settings()["provider_init_timeout"]),
         # How long a client should wait for ``POST /sessions`` without a profile
         # of its own override, computed by ``utils.init_allowance`` from the value
         # above. A client that is not this package (the CAO Shelf) reads it here
